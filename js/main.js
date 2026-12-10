@@ -2492,7 +2492,7 @@ function updateHeaderProfile(user) {
         ? 'Amministratore' 
         : (user.role === 'docente' 
             ? 'Docente' 
-            : (user.classId ? `Classe ${user.classId}` : (user.role === 'amico' || user.role === 'ospite' ? 'Amico Palestra' : 'Studente')));
+            : (user.role === 'amico' || user.role === 'ospite' ? 'Amico Palestra' : 'Studente'));
 
     // 1. Header Profile Widget (barra superiore a destra)
     profileWidget.innerHTML = `
